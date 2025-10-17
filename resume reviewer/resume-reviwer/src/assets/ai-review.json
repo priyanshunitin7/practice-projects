@@ -1,0 +1,10 @@
+{
+  "scores": [
+    { "name": "Skills", "score": 87 },
+    { "name": "Experience", "score": 76 },
+    { "name": "Education", "score": 91 },
+    { "name": "Projects", "score": 83 },
+    { "name": "Soft Skills", "score": 78 }
+  ],
+  "summary": "Your resume showcases strong technical skills and relevant experience. Consider elaborating on leadership roles and quantifying achievements in past projects."
+}
